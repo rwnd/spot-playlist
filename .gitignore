@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+
+# Probe secrets and generated reports
+.env.probe
+probe/.env.probe
+
+# Logs and editor state
+*.log
+.DS_Store
+.vscode/
+.idea/

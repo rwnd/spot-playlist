@@ -1,0 +1,23 @@
+{
+  "name": "@vibequeue/probe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Spotify Web API capability probe for VibeQueue RFC-001.",
+  "type": "module",
+  "scripts": {
+    "probe": "tsx src/index.ts",
+    "get-token": "tsx src/get-token.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

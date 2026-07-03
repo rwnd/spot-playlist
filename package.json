@@ -1,0 +1,17 @@
+{
+  "name": "vibequeue",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Monorepo for the VibeQueue Spotify companion app and API validation probes.",
+  "workspaces": [
+    "probe"
+  ],
+  "scripts": {
+    "probe": "npm run probe --workspace @vibequeue/probe",
+    "probe:headless": "npm run probe --workspace @vibequeue/probe -- --headless",
+    "check": "npm run check --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
