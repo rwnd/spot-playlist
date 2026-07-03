@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.env.probe
+*.log
+.DS_Store
+probe-report.json

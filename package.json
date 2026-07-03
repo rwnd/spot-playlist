@@ -1,0 +1,15 @@
+{
+  "name": "vibequeue",
+  "private": true,
+  "description": "VibeQueue monorepo — Spotify vibe-to-playlist companion app",
+  "workspaces": [
+    "probe"
+  ],
+  "scripts": {
+    "probe": "npm run probe -w probe --",
+    "probe:headless": "npm run probe -w probe -- --headless"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
