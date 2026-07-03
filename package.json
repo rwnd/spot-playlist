@@ -1,0 +1,17 @@
+{
+  "name": "vibequeue",
+  "version": "0.1.0",
+  "description": "VibeQueue monorepo — Spotify companion app",
+  "private": true,
+  "workspaces": [
+    "probe"
+  ],
+  "scripts": {
+    "probe": "npm run probe --workspace=probe",
+    "get-token": "npm run get-token --workspace=probe",
+    "typecheck": "npm run typecheck --workspace=probe"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

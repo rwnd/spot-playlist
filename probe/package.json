@@ -1,0 +1,24 @@
+{
+  "name": "@vibequeue/probe",
+  "version": "0.1.0",
+  "description": "RFC-001: Spotify API capability probe",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "probe": "node --import tsx/esm src/index.ts",
+    "get-token": "node --import tsx/esm src/get-token.ts",
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.env.probe
+# Keep .env.probe.example committed (no secrets)
