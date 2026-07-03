@@ -1,0 +1,24 @@
+{
+  "name": "@spot-playlist/probe",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Spotify Web API capability probe",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "probe": "tsx src/index.ts",
+    "get-token": "tsx src/get-token.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.10",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}

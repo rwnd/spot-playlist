@@ -1,0 +1,15 @@
+{
+  "name": "spot-playlist-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Monorepo for Spotify companion app and API probes",
+  "workspaces": [
+    "probe",
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "probe": "npm --workspace probe run probe",
+    "probe:headless": "npm --workspace probe run probe -- --headless"
+  }
+}
