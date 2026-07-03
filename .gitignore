@@ -1,0 +1,21 @@
+### Node ###
+node_modules/
+npm-debug.log*
+dist/
+build/
+*.tsbuildinfo
+
+### Env / secrets ###
+.env
+.env.*
+!.env.*.example
+
+### Probe transient output (dated reports in probe/results/ ARE committed) ###
+probe/probe-report.json
+
+### OS ###
+.DS_Store
+
+### Editors ###
+.vscode/
+.idea/
