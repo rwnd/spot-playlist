@@ -1,0 +1,21 @@
+{
+  "name": "@vibequeue/probe",
+  "private": true,
+  "version": "0.1.0",
+  "description": "RFC-001: Spotify Web API capability probe. Runs a battery of endpoint tests against a real app credential and emits a machine-readable capability report.",
+  "type": "module",
+  "scripts": {
+    "probe": "tsx index.ts",
+    "get-token": "tsx get-token.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

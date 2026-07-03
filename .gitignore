@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Secrets — never commit credentials
+.env
+.env.*
+!.env.probe.example
+
+# Working copy of the probe report (dated copies under probe/results/ ARE committed)
+probe/probe-report.json
+
+# Editor/OS noise
+.DS_Store
+*.log
